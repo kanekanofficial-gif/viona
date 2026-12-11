@@ -1,27 +1,49 @@
-# KANEKAN — Web Development Portfolio
+![KANEKAN — developer portfolio](banner.svg)
 
-> **Frontend · Backend · Interactive Web**
+# Selected work · 2026
 
-Независимые демонстрационные проекты для изучения веб-разработки и представления возможностей интерфейсов. Подготовлены с помощью AI; не являются выполненными коммерческими заказами.
+**Web development / Frontend / REST API / Interactive interfaces**
 
-## Selected projects
+Подборка экспериментальных веб-приложений и демонстрационных проектов. Примеры подготовлены с помощью AI; они не являются выполненными коммерческими заказами.
 
-| Project | Focus | Source |
-|---|---|---|
-| **OBSERVATORY** | Open-Meteo REST API, fetch, cancellation, error states | [HTML](observatory.html) |
-| **FLOW** | Interactive task board, drag & drop, localStorage, search | [HTML](flow.html) |
-| **PRISM** | CSS 3D transforms, pointer interaction, accessible controls | [HTML](prism.html) |
+## 01 — OBSERVATORY
 
-## Stack
+**Live weather dashboard**
+
+Интеграция Open-Meteo API, выбор города, текущие погодные показатели, прогноз на неделю, обработка ошибок и отмена предыдущего запроса.
+
+[Исходный код →](observatory.html) · `REST API` `Fetch` `AbortController`
+
+## 02 — FLOW
+
+**Interactive project board**
+
+Доска управления задачами с drag-and-drop, поиском, изменением статусов и локальным сохранением данных.
+
+[Исходный код →](flow.html) · `JavaScript` `DOM` `localStorage`
+
+## 03 — PRISM
+
+**Interactive 3D playground**
+
+Трёхмерная CSS-сцена с управлением мышью и ползунками, масштабированием и каркасным режимом.
+
+[Исходный код →](prism.html) · `CSS 3D` `Pointer Events`
+
+## 04 — VIONA
+
+**Web service**
+
+[Существующий репозиторий проекта →](https://github.com/kanekanofficial-gif/viona/tree/main)
+
+---
+
+### Technologies
 
 `HTML5` · `CSS3` · `JavaScript` · `REST API` · `Git`
 
-## Run locally
+### Run the demos
 
-Download the HTML file of a project and open it in a modern browser. OBSERVATORY needs an internet connection to access the Open-Meteo API; the other two are standalone. No build step or installation required.
+Скачайте HTML выбранного проекта и откройте в современном браузере. Для Observatory требуется интернет. Сборка и установка зависимостей не нужны.
 
-## Existing project
-
-[VIONA — web service source repository](https://github.com/kanekanofficial-gif/viona/tree/main)
-
-These examples are prototypes; production integration and testing are separate. The portfolio branch does not modify the main branch.
+Демо-приложения не являются готовыми production-системами. Ветка portfolio отделена от основной ветки VIONA.
